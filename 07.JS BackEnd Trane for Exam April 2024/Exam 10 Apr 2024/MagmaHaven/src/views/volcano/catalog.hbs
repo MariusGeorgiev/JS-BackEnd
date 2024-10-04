@@ -1,0 +1,21 @@
+<main>
+  <section class="volcano-catalog">
+    <h1 id="title"><span>Volcano</span> Catalog</h1>
+
+    {{#if volcano}}
+    <div class="item-list">
+
+      {{#each volcano}}
+      {{> volcano-card}}
+      {{/each}}
+
+    </div>
+
+    {{else}}
+    <div class="no-volcano">
+      <p>There are no volcano found yet!</p>
+    </div>
+    {{/if}}
+
+  </section>
+</main>
